@@ -1,0 +1,24 @@
+LICENCIA DE DERECHOS DE AUTOR
+TODOS LOS DERECHOS RESERVADOS
+
+Titulares de los derechos
+
+Desarrollador: Miguel Ángel Moreno
+Creadora de Contenido: Pilar16YT27
+
+© Miguel Ángel Moreno y Pilar16YT27. Todos los derechos reservados.
+
+Ámbito
+
+Esta licencia se aplica al código, diseño, textos, imágenes y demás materiales
+incluidos en este proyecto, salvo que un material indique expresamente otra
+titularidad o licencia.
+
+Condiciones
+
+No se concede permiso para copiar, reproducir, modificar, adaptar, publicar,
+distribuir, sublicenciar ni utilizar comercialmente el proyecto o sus materiales,
+total o parcialmente, sin autorización previa y por escrito de ambos titulares.
+
+Cualquier autorización deberá indicar por escrito el material autorizado y los
+usos permitidos. Todos los derechos no concedidos expresamente quedan reservados.
