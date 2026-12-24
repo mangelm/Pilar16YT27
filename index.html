@@ -9,6 +9,19 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <svg class="filter-definitions" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="lava-goo" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="14" result="blur" />
+        <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -8" />
+      </filter>
+    </defs>
+  </svg>
+  <div class="lava-field" aria-hidden="true">
+    <span class="lava-blob"></span><span class="lava-blob"></span>
+    <span class="lava-blob"></span><span class="lava-blob"></span>
+    <span class="lava-blob"></span><span class="lava-blob"></span>
+  </div>
   <div class="bubble-field" aria-hidden="true">
     <span class="bubble bubble-1"></span><span class="bubble bubble-2"></span>
     <span class="bubble bubble-3"></span><span class="bubble bubble-4"></span>
